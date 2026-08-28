@@ -1,0 +1,20 @@
+[
+  {
+    "id": "7832954f-51c6-4113-86de-5c92e42dab95",
+    "short_code": "JFScXnw",
+    "original_url": "https://chatgpt.com/c/6a8ef266-088c-83e8-8e75-1859c4e90662",
+    "created_at": "2026-08-28T18:00:59.646916Z",
+    "expires_at": "2026-08-29T18:00:00Z",
+    "custom_alias": null,
+    "click_count": 1,
+    "last_clicked_at": "2026-08-28T18:01:16.996234+00:00",
+    "clicks": [
+      {
+        "timestamp": "2026-08-28T18:01:16.996234+00:00",
+        "referrer": null,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+        "client_ip": "127.0.0.1"
+      }
+    ]
+  }
+]
